@@ -1,0 +1,24 @@
+:root{--bg:#0a0f14;--panel:#0c1118;--edge:#1a2230;--ink:#e9f1ff;--mut:#9eb2cc;--good:#22c55e;--bad:#ef4444;--warn:#f59e0b;--glow:#0ea5e9}
+*{box-sizing:border-box} html,body{margin:0;background:radial-gradient(1200px 800px at 12% -12%, rgba(14,165,233,.08), var(--bg) 40%) fixed;color:var(--ink);font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--edge);background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(0,0,0,.2))}
+.brand b{letter-spacing:.4px}.brand span{color:var(--mut)}
+.ghost{background:transparent;border:1px solid var(--edge);border-radius:10px;color:var(--ink);padding:8px 10px;cursor:pointer}
+.wrap{max-width:980px;margin:0 auto;padding:14px}
+.bar{display:flex;gap:10px;align-items:center;margin-bottom:12px}
+.file{border:1px dashed var(--edge);border-radius:10px;padding:10px 12px;color:var(--ink);cursor:pointer}
+.file input{display:none}
+button{background:linear-gradient(180deg,#38bdf8,#14b8a6);border:none;border-radius:10px;color:#00131a;padding:10px 14px;font-weight:800;cursor:pointer}
+.list{display:grid;gap:16px}
+.card{background:linear-gradient(180deg,#0d131a,#0a0f15);border:1px solid var(--edge);border-radius:16px;padding:18px;box-shadow:0 0 0 1px #0b1624, 0 20px 40px rgba(0,0,0,.45);position:relative}
+.card::after{content:"";position:absolute;inset:-2px;border-radius:18px;box-shadow:0 0 36px rgba(14,165,233,.25);pointer-events:none}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.time{font-weight:900;font-size:18px}
+.dir{font-weight:900;letter-spacing:.5px}
+.dir.long{color:var(--good)} .dir.short{color:var(--bad)}
+.order{font-weight:900}
+.order.buy{color:#22c55e} .order.sell{color:#ef4444}
+.entry{color:#22c55e;font-weight:900;margin-top:6px}
+.tp{color:#facc15;font-weight:800} .stop{color:#ef4444;font-weight:900}
+.sep{height:1px;background:#142033;margin:10px 0;border-radius:999px}
+.small{color:var(--mut);font-size:.9rem}
+.badge{padding:4px 8px;border-radius:999px;border:1px solid #19304a;background:#0f1724;font-weight:800;color:#9bd0ff}

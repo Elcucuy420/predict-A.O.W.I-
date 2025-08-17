@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>A.O.W.I — Classic HUD (Revert+)</title>
+<link rel="manifest" href="manifest.json"/>
+<meta name="theme-color" content="#0a0f14"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<header class="top">
+  <div class="brand">🤖 <b>A.O.W.I</b> Actions <span>— Classic+</span></div>
+  <div class="right"><button id="update" class="ghost">Update prediction</button><span id="state" class="mut">Ready</span></div>
+</header>
+
+<main class="wrap">
+  <section class="bar">
+    <label class="file"><input id="file" type="file" accept="image/*" multiple> Velg filer</label>
+    <button id="analyze">Analyze</button>
+  </section>
+
+  <section id="list" class="list"></section>
+</main>
+
+<script src="app.js?v=classicplus"></script>
+</body>
+</html>
